@@ -6,9 +6,13 @@ realm = "shared"
 registry = "https://github.com/UpliftGames/wally-index"
 version = "3.2.0"
 exclude = [
-	"docs", ".moonwave", "test",
-	"ZonePlus.rbxm", "ZonePlus.rbxmx",
-	".gitignore", "foreman.toml",
+	"docs",
+	".moonwave",
+	"test",
+	"ZonePlus.rbxm",
+	"ZonePlus.rbxmx",
+	".gitignore",
+	"foreman.toml",
 ]
 
 [dependencies]
